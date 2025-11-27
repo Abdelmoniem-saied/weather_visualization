@@ -15,9 +15,19 @@ weather-visualization/
 ## How to Run
 
 1. Make sure you have Python installed.
-2. Install required packages: `matplotlib`
+2. Install required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
 3. Run the Python script:
 
 ```bash
 python src/sitka_highs.py
 ```
+
+## Notes
+
+- The CSV files contain daily high and low temperatures.
+- You can add more CSV files for different locations and update the scripts accordingly.
